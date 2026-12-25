@@ -225,8 +225,6 @@ Explore all five aesthetics and browse the additional visual references collecte
 
 ---
 
-**Visual references:** [Cosmos](https://cosmos.so)
-
 **Created by:** [@darisiio](https://www.instagram.com/darisiio/)
 
-*More to come.*
+*more to come*
